@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.my-scroll {
+  overflow-y: auto;
+}
+
+/* Chrome, Safari, Edge */
+.my-scroll::-webkit-scrollbar {
+  width: 6px; 
+  background: transparent;
+}
+
+.my-scroll::-webkit-scrollbar-thumb {
+  background: transparent; 
+}
+
+/* Firefox */
+.my-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+
+body{
+  background-color: var(--background);
+}
+.hover-btn:hover{
+background-color: transparent !important;
+}
+.no-focus:focus-visible
+  {
+      --tw-ring-color:border-border !important;
+  }
+.focus\:ring-ring:focus {
+    --tw-ring-color: border-border !important;
+}
+.checkboxBtn
+{
+  background-color: #222222 !important;
+}
+/* Fade + Scale + Slide IN (ENTER ONLY) */
+.animate-enter {
+  animation: enterOnly 0.35s ease-out forwards;
+}
+
+@layer base {
+:root {
+  --background: #e6e9e8;       
+  --background2: #FFFFFF;
+  --background3: #F7F8FA;      
+  --background4: #fff;      
+  --hover-row: #F7F8FA; 
+  --background-layer:rgba(0, 0, 0,0.8);
+  /* Text Colors */
+  --text-base: #121212; 
+  --text-main: #444444;            
+
+  /* Foreground */
+  --foreground: #1A1A1A;
+
+  /* Cards */
+  --card: #FFFFFF;
+  --card-foreground: #1A1A1A;
+
+  /* Popovers */
+  --popover: #FFFFFF;
+  --popover-foreground: #1A1A1A;
+
+  /* Primary (same for both modes – تمام جدًا) */
+  --primary: #9082BB;
+  --primary-foreground: #FFFFFF;
+
+  /* Secondary */
+  --secondary: #413B55;
+  --secondary-foreground: #FFFFFF;
+
+  /* Muted */
+  --muted: #F1F1F1;
+  --muted-foreground: #777777;
+
+  /* Accent */
+  --accent: #F1F1F1;
+  --accent-foreground: #1A1A1A;
+
+  /* Destructive */
+  --destructive: #E05656;
+  --destructive-foreground: #FFFFFF;
+
+  /* Border / Input */
+  --border: #D0D0D0;
+  --input: #E4E4E4;
+
+  /* Ring color */
+  --ring: #9082BB;
+
+  --radius: 0.5rem;
+
+  /* Charts (appropriate light mode conversions) */
+  --chart-1: 12 76% 61%;
+  --chart-2: 173 58% 39%;
+  --chart-3: 197 37% 24%;
+  --chart-4: 43 74% 66%;
+  --chart-5: 27 87% 67%;
+}
+
+  .dark {
+    --background: #1d1d1d;
+    --background2: #121212;
+    --background3: #222222;
+    --background4: #2B2A2A;
+    --background-layer:rgba(255, 255, 255,0.1);
+
+    --text-main:#BBBBBB;
+    --text-base:white;
+    --hover-row: #333333;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: #9082BB;
+    --primary-foreground: 0 0% 9%;
+    --secondary:#413B55;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 14.9%;
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 0 0% 14.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border:#555555;
+    --input: 0 0% 14.9%;
+    --ring:#9082BB;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
+}
